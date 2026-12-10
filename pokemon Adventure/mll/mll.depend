@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1796928389 source:c:\users\ratna\onedrive\pokemon adventure\mll\dll.cpp
+	"dll.h"
+
+1796928302 c:\users\ratna\onedrive\pokemon adventure\mll\dll.h
+	"mll.h"
+
+1796927946 c:\users\ratna\onedrive\pokemon adventure\mll\mll.h
+	<iostream>
+	<string>
+
+1796928451 source:c:\users\ratna\onedrive\pokemon adventure\mll\main.cpp
+	"mll.h"
+	"dll.h"
+
+1796928139 source:c:\users\ratna\onedrive\pokemon adventure\mll\mll.cpp
+	"mll.h"
+	"dll.h"
+
